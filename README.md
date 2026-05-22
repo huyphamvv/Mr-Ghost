@@ -1,4 +1,4 @@
-# Hi there, I'm [Pham Van Huy] 👋
+# Hi there, I'm Pham Van Huy👋
 
 ### 🚀 About Me
 - 🎓 **Education:** Senior student majoring in **Automation and Control Engineering** at Hanoi University of Science and Technology (HUST).
@@ -14,19 +14,19 @@
 | :--- | :--- |
 | **Specialization** | Power Electronics, Electric Drives, Control Theory (PID, SMC, etc.) |
 | **Simulation & Modeling**| MATLAB/Simulink, PSIM, LTspice |
-| **Hardware & Firmware** | // |
-| **Software & Design** | // |
+| **Hardware & Firmware** | |
+| **Software & Design** | |
 
 ---
 
 ### 📁 Featured Projects
 
-#### ⚡ [Project Name 1: e.g., Modular Multilevel Converter Simulation]
+#### ⚡ [Project Name 1: Modular Multilevel Converter Simulation]
 - **Description:** Simulation model for an MMC-HVDC system to analyze DC-link stability and power quality.
 - **Tech stack:** MATLAB/Simulink, PS-PWM modulation techniques.
-- **Key achievement:** |//|
+- **Key achievement:** 
 
-#### 🛸 [Project Name 2: e.g., Quadrotor Control System Design]
+#### 🛸 [Project Name 2:  Quadrotor Control System Design]
 - **Description:** Modeled and simulated a quadrotor UAV featuring a cascaded PID control loop for altitude and attitude stabilization.
 - **Tech stack:** MATLAB, Simulink, Kinematics & Dynamics modeling.
 
